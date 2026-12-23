@@ -75,4 +75,4 @@ Le programme crée aussi `journal.db`, à ouvrir avec [DB Browser for SQLite](ht
 
 ## Contexte
 
-Projet perso, décembre 2026, code et données générés avec Claude (IA). Même type de règles que mon jeu [Pare-feu](https://github.com/mehdi-louisse/jeu-pare-feu).
+Projet perso, mai 2026, README generé par Claude. Même type de règles que mon jeu [Pare-feu](https://github.com/mehdi-louisse/jeu-pare-feu).
